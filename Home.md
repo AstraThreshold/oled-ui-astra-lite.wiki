@@ -55,4 +55,4 @@ For support:
 1. Check the Wiki first
 2. Open an Issue if needed
 
-Thanks for reading this far - now go have fun tinkering!
+Thanks for reading this far - have fun! 
