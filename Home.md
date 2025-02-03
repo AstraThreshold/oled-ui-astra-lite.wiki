@@ -1,6 +1,6 @@
 Welcome to the oled-ui-astra-lite wiki!
 
-![image](https://github.com/AstraThreshold/oled-ui-astra-lite/blob/main/IMG/IMG1.JPG?raw=true)
+![image](https://github.com/AstraThreshold/oled-ui-astra-lite/blob/main/IMG/IMG1.JPG)
 # 简体中文 
 ***or [English](#English)***
 ## 序言
