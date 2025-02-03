@@ -28,6 +28,10 @@ Welcome to the oled-ui-astra-lite wiki!
 
 依然，感谢大家有耐心看到这里，愿你们玩得开心。
 
+forpaindream 2025.02.03 13:27
+
+于北京
+
 ---
 # English
 ***或者 [简体中文](#简体中文)***
@@ -56,3 +60,7 @@ For support:
 2. Open an Issue if needed
 
 Thanks for reading this far - now go have fun tinkering! 
+
+forpaindream. 2025.02.03 13:27
+
+Beijing
