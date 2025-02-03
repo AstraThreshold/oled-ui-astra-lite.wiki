@@ -1,7 +1,6 @@
 ## Preface
 
-* [序言](https://github.com/dcfsswindy/oled-ui-astra/wiki#%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
-* [Preamble](https://github.com/dcfsswindy/oled-ui-astra/wiki#English)
+* [序言 - Preamble](https://github.com/dcfsswindy/oled-ui-astra/wiki#%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
 
 ## Getting Started
 
