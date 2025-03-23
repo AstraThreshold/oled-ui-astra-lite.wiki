@@ -4,7 +4,7 @@
 
 ## Getting Started
 
-* [astra UI 介绍 - astra UI Introductoon](https://github.com/dcfsswindy/oled-ui-astra/wiki/astra-UI%E4%BB%8B%E7%BB%8D-%E2%80%90-astra-UI-Introduction#%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
+* [astra UI Lite 介绍 - astra UI Lite Introductoon](https://github.com/AstraThreshold/oled-ui-astra-lite/wiki/astra-UI-lite-%E4%BB%8B%E7%BB%8D-%E2%80%90-astra-UI-lite-introduction)
 
 ## APIs
 
