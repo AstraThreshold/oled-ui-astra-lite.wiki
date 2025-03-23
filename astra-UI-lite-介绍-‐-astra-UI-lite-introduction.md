@@ -66,8 +66,8 @@
 ```c
 void loop()
 {
-	astra_ui_widget_core();
-	astra_ui_main_core();
+  astra_ui_widget_core();
+  astra_ui_main_core();
 }
 ```
 `astra UI Lite` 包含了三个关键部分，分别是 `astra_ui_item` 、`astra_ui_drawer` 和 `astra_ui_core` 。分别起到了类型定义、渲染绘制和调度管理的作用。三者相互不干扰，代码间相互不耦合，同时按顺序包含。
